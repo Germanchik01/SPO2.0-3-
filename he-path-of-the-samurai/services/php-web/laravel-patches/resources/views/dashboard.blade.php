@@ -200,8 +200,9 @@ document.addEventListener('DOMContentLoaded', async function () {
     <div class="col-12 order-first mt-3">
       <div class="card shadow-sm">
         <div class="card-body">
+          <div style="background-color: #873badff; padding: 20px; border-radius: 8px;">
           <div class="d-flex justify-content-between align-items-center mb-2">
-            <h5 class="card-title m-0">Астрономические события (AstronomyAPI)</h5>
+            <h5 class="card-title m-0" style="color: #ad3b8eff"; >Астрономические события (AstronomyAPI)</h5>
             <form id="astroForm" class="row g-2 align-items-center">
               <div class="col-auto">
                 <input type="number" step="0.0001" class="form-control form-control-sm" name="lat" value="55.7558" placeholder="lat">
@@ -216,6 +217,7 @@ document.addEventListener('DOMContentLoaded', async function () {
                 <button class="btn btn-sm btn-primary" type="submit">Показать</button>
               </div>
             </form>
+          </div>
           </div>
 
           <div class="table-responsive">
