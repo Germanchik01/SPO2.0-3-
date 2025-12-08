@@ -1,6 +1,45 @@
 @extends('layouts.app')
 
 @section('content')
+<style>
+  .card-title {
+    background-color: #6f42c1;
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 0.375rem;
+    margin: -0.5rem -0.5rem 1rem -0.5rem;
+    display: inline-block;
+  }
+
+  h3.mb-3 {
+    background-color: #6f42c1;
+    color: white;
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.5rem;
+    display: inline-block;
+  }
+  
+  .shadow-sm {
+    box-shadow: 0 .125rem .25rem rgba(111, 66, 193, 0.15) !important;
+    border: 1px solid #d8c8ff;
+  }
+  
+  .btn-outline-primary {
+    color: #6f42c1;
+    border-color: #6f42c1;
+  }
+  
+  .btn-outline-primary:hover {
+    background-color: #6f42c1;
+    border-color: #6f42c1;
+    color: white;
+  }
+  
+  .list-group-item {
+    border-color: #e9d8fd;
+  }
+</style>
+
 <div class="container py-4">
   <h3 class="mb-3">МКС данные</h3>
 

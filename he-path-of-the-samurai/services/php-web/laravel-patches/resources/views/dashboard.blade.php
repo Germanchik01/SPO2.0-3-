@@ -1,8 +1,8 @@
 @extends('layouts.app')
 
-<link href="{{ asset('css/dashboard.css') }}" rel="stylesheet">
 @section('content')
 <style>
+
   .card-title {
     background-color: #6f42c1;
     color: white;

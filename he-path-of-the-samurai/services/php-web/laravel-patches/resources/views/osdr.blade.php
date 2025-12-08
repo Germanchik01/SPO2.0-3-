@@ -1,6 +1,21 @@
 @extends('layouts.app')
 
 @section('content')
+<style>
+  h3.mb-3 {
+    background-color: #6f42c1;
+    color: white;
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.5rem;
+    display: inline-block;
+  }
+  .table th {
+    background-color: #e9d8fd;
+    color: #4c3391;
+  }
+</style>
+
+
 <div class="container py-3">
   <h3 class="mb-3">NASA OSDR</h3>
   <div class="small text-muted mb-2">Источник {{ $src }}</div>
