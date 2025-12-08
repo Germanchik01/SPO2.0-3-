@@ -1,7 +1,49 @@
 @extends('layouts.app')
 
+<link href="{{ asset('css/dashboard.css') }}" rel="stylesheet">
 @section('content')
-<div class="container pb-5">
+<style>
+  .card-title {
+    background-color: #6f42c1;
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 0.375rem;
+    margin: -0.5rem -0.5rem 1rem -0.5rem;
+    display: inline-block;
+  }
+  .table th {
+    background-color: #e9d8fd;
+    color: #4c3391;
+  }
+  .jwst-nav {
+    background-color: #6f42c1;
+    color: white;
+    border: 2px solid #5a32a3;
+  }
+  .jwst-nav:hover {
+    background-color: #5a32a3;
+    border-color: #4c2891;
+  }
+  #map,
+  .jwst-track {
+    border: 2px solid #d8c8ff !important;
+  }
+  .btn-primary {
+    background-color: #6f42c1;
+    border-color: #6f42c1;
+  }
+  .btn-primary:hover {
+    background-color: #5a32a3;
+    border-color: #5a32a3;
+  }
+  .shadow-sm {
+    box-shadow: 0 .125rem .25rem rgba(111, 66, 193, 0.15) !important;
+  }
+  .card-header.fw-semibold{
+    background-color: #5a32a3;
+  }
+</style>
+<div class="container_pb-5">
   {{-- верхние карточки --}}
   <div class="row g-3 mb-2">
     <div class="col-6 col-md-3"><div class="border rounded p-2 text-center">
@@ -200,9 +242,8 @@ document.addEventListener('DOMContentLoaded', async function () {
     <div class="col-12 order-first mt-3">
       <div class="card shadow-sm">
         <div class="card-body">
-          <div style="background-color: #873badff; padding: 20px; border-radius: 8px;">
           <div class="d-flex justify-content-between align-items-center mb-2">
-            <h5 class="card-title m-0" style="color: #ad3b8eff"; >Астрономические события (AstronomyAPI)</h5>
+            <h5 class="card-title m-0"; >Астрономические события (AstronomyAPI)</h5>
             <form id="astroForm" class="row g-2 align-items-center">
               <div class="col-auto">
                 <input type="number" step="0.0001" class="form-control form-control-sm" name="lat" value="55.7558" placeholder="lat">
@@ -217,7 +258,6 @@ document.addEventListener('DOMContentLoaded', async function () {
                 <button class="btn btn-sm btn-primary" type="submit">Показать</button>
               </div>
             </form>
-          </div>
           </div>
 
           <div class="table-responsive">
